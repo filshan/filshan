@@ -105,16 +105,6 @@
   <img width="98%" src="https://streak-stats.demolab.com?user=filshan&hide_border=true&background=0D1117&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 </p>
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-<h2 align="center">Cloud & DevOps Engineering</h2>
-
-<p align="center">
-  <img src="./assets/cloud-devops.png"
-       alt="Cloud and DevOps Engineering"
-       width="100%" />
-</p>
-
 <!-- ==================== PROFILE SUMMARY ==================== -->
 
 <h2 align="center">Development Overview</h2>
