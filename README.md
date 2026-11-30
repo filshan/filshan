@@ -107,10 +107,12 @@
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
 
-<h2 align="center">Contribution Activity</h2>
+<h2 align="center">Cloud & DevOps Engineering</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=filshan&bg_color=0d1117&color=38bdf8&line=22d3ee&point=ffffff&area=true&area_color=0369a1&hide_border=true&radius=10" width="100%" />
+  <img src="./assets/cloud-devops.png"
+       alt="Cloud and DevOps Engineering"
+       width="100%" />
 </p>
 
 <!-- ==================== PROFILE SUMMARY ==================== -->
